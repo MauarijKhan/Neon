@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "Neon Sneaker Safari",
+    "slug": "neon-sneaker-safari",
+    "version": "1.0.1",
+    "orientation": "landscape",
+    "userInterfaceStyle": "automatic",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "backgroundColor": "#020210"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#020210"
+      },
+      "package": "com.neonfootwear.sneakersafari",
+      "versionCode": 2
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": []
+  }
+}
